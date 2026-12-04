@@ -1,4 +1,4 @@
-import U9 from"./fitout-vp.Bv_5pNC3.js";/**
+import U9 from"./fitout-vp.C6wjPyXn.js";/**
  * @license
  * Copyright 2010-2025 Three.js Authors
  * SPDX-License-Identifier: MIT
