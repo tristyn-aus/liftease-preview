@@ -1,0 +1,1 @@
+const a={legalName:"Lift Ease Pty Ltd",phoneDisplay:"1300 81 01 47",abn:"64 689 763 335"},e={enabled:!1,gtm:["GTM-MG4DJ594"],googleAds:"AW-17781263613",metaPixel:"644695601739729",googleAdsLeadLabel:"pxIbCMjp0Z4dEP2Z4p5C",googleAdsPhoneLabel:"rRJKCNma2Z4dEP2Z4p5C"},s={fullElevators:{short:"5 Year Parts Warranty"}};export{a as S,e as T,s as W};
